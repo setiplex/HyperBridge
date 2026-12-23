@@ -1,0 +1,15 @@
+{
+  "id": "erics-tv",
+  "revision": 2,
+  "focusedCardSize": "minimum",
+  "title": "Eric's TV",
+  "color": "#ec9f55",
+  "settingsPosition": "projectivy-native",
+  "tiles": [
+    { "name": "YouTube", "package": "com.amazon.firetv.youtube", "labels": ["YouTube"] },
+    { "name": "Netflix", "package": "com.netflix.ninja", "labels": ["Netflix"] },
+    { "name": "Hulu", "package": "com.hulu.plus", "labels": ["Hulu"] },
+    { "name": "Discovery+", "package": "com.discovery.discoveryplus.firetv", "labels": ["discovery+", "Discovery Plus"] },
+    { "name": "Disney Plus", "package": "com.disney.disneyplus", "labels": ["Disney+", "Disney Plus"] }
+  ]
+}

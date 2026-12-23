@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Linux Bridge Setup
+Comment=Prepare this Ubuntu computer for OmniRig
+Icon=utilities-terminal
+Terminal=true
+Exec=bash -c 'script_dir="$(dirname "$1")"; bash "$script_dir/lb.sh"; result=$?; echo; if [ $result -eq 0 ]; then echo "Setup completed. You can close this window."; else echo "Setup failed with exit code $result."; fi; read -rp "Press Enter to close..."' bash %k
+Categories=System;Network;
+StartupNotify=true

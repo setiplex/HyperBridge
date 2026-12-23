@@ -1,0 +1,55 @@
+/* Keep both Fire TV pages 16px inside the workspace's right-hand outline. */
+.content:has(#fireTvHome:not(.hidden)),
+.content:has(#fireTvView:not(.hidden)) { padding-right: 50px; min-width: 0; }
+#fireTvHome, #fireTvView { min-width: 0; max-width: 100%; }
+#fireTvView { overflow: auto; }
+.projectivy-controls { display: grid; gap: 10px; min-width: 0; }
+.projectivy-toolbar { display: flex; flex-wrap: wrap; gap: 8px; }
+.projectivy-remote-view { display: grid; grid-template-columns: minmax(0, 1fr) 180px; gap: 16px; align-items: center; }
+.projectivy-screen { min-width: 0; aspect-ratio: 16 / 9; background: #080c13; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; display: grid; place-items: center; }
+.projectivy-screen img { width: 100%; height: 100%; object-fit: contain; }
+.projectivy-screen p { padding: 20px; text-align: center; }
+.projectivy-remote { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 5px; }
+.projectivy-remote .btn { min-width: 0; padding: 12px 3px; font-size: 12px; }
+.remote-up { grid-column: 2; }
+.remote-left { grid-column: 1; grid-row: 2; }
+.remote-select { grid-column: 2; grid-row: 2; }
+.remote-right { grid-column: 3; grid-row: 2; }
+.remote-down { grid-column: 2; grid-row: 3; }
+.remote-back { grid-column: 1 / -1; grid-row: 4; }
+#fireTvEditor summary { cursor: pointer; padding: 8px 0; }
+@media (max-width: 850px) { .projectivy-remote-view { grid-template-columns: minmax(0, 1fr); } .projectivy-remote { width: 180px; justify-self: center; } }
+#fireTvConnect, #fireTvEditor { grid-template-columns: minmax(0, 1fr); }
+#fireTvConnect > *, #fireTvEditor > * { min-width: 0; max-width: 100%; }
+#fireTvConnect { display: grid; justify-items: start; gap: 8px; margin: 8px 0; }
+#fireTvConnect label { width: min(100%, 320px); margin: 0; }
+#fireTvConnect input { width: 100%; }
+#fireTvConnect p { margin: 0; }
+#fireTvConnect :is(p, #fireTvDiscoveryResults):empty { display: none; }
+.fire-tv-connect-actions, #fireTvDiscoveryResults { display: flex; flex-wrap: wrap; gap: 6px; }
+#fireTvEditor { display: grid; gap: 14px; align-content: start; }
+.fire-tv-fields { display: grid; grid-template-columns: 1fr 1fr minmax(130px, auto); gap: 12px; }
+.fire-tv-layout { display: grid; grid-template-columns: minmax(250px, 1fr) minmax(280px, 1.25fr); gap: 14px; }
+.fire-tv-shortcuts, #fireTvTiles { display: grid; align-content: start; gap: 8px; }
+.fire-tv-tile { display: grid; grid-template-columns: 1fr 1.4fr auto; align-items: end; gap: 6px; }
+.fire-tv-tile input { width: 100%; }
+.fire-tv-tile-actions { display: flex; gap: 3px; }
+.fire-tv-tile-actions .btn { padding-inline: 8px; }
+#fireTvPreview { width: 100%; aspect-ratio: 16 / 9; background: #10151e; border: 1px solid var(--line); border-radius: 12px; }
+#fireTvEditor > button, #fireTvAdd { justify-self: start; }
+#fireTvStatus { margin: 0; overflow-wrap: anywhere; }
+.fire-tv-target { width: min(100%, 320px); }
+.fire-tv-layout-picker { display: grid; gap: 6px; width: min(100%, 320px); margin-top: 12px; }
+.fire-tv-layout-picker select { width: 100%; }
+.erics-tv-preview { padding: 28px; border: 1px solid var(--line); border-radius: 16px; background: #0c1320; aspect-ratio: 16/7; display: flex; flex-direction: column; }
+.erics-tv-preview header { display: flex; align-items: center; justify-content: space-between; }
+.erics-tv-preview h2 { margin: 0; }
+.erics-tv-native-settings { font-size: 12px; padding: 6px 12px; border: 1px solid #526176; border-radius: 6px; }
+.erics-tv-apps { flex: 1; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; align-content: center; }
+.erics-tv-app { aspect-ratio: 16/9; display: grid; place-items: center; padding: 10px; border-radius: 12px; text-align: center; font-size: clamp(12px, 1.7vw, 27px); font-weight: 700; }
+.erics-tv-app-0 { background: #c51e27; outline: 3px solid #ec9f55; }
+.erics-tv-app-1 { background: #1b1015; color: #ff3642; }
+.erics-tv-app-2 { background: #102d24; color: #56efa1; }
+.erics-tv-app-3 { background: #173e64; }
+.erics-tv-app-4 { background: #162a60; }
+@media (max-width: 1050px) { .fire-tv-layout { grid-template-columns: minmax(0, 1fr); } }

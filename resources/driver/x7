@@ -1,0 +1,18 @@
+#!/bin/bash
+# Correct RTL8126 offline installer, XAPI PIF rescan, and reboot
+set -u
+D="$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)"
+A="$D/r8125-module-9.018.00-1.xcpng8.3.x86_64.rpm"
+B="$D/r8126-module-10.018.00-1.xcpng8.3.x86_64.rpm"
+L=/tmp/x8126-x7.log
+exec > >(tee "$L") 2>&1
+echo "RTL8126 corrected offline installer with PIF rescan"
+test "$(id -u)" = 0 || { echo "Run as root"; exit 1; }
+test -f "$A" -a -f "$B" || { echo "Required RPM files are missing beside x7"; exit 1; }
+rpm -Uvh --nosignature "$A" "$B" || { echo "FAILED: RPM install - see $L"; exit 1; }
+depmod -a && dracut --force || { echo "FAILED: initramfs rebuild - see $L"; exit 1; }
+HOST_UUID="$(xe host-list --minimal)"
+test -n "$HOST_UUID" || { echo "FAILED: no host UUID returned by xe"; exit 1; }
+xe pif-scan host-uuid="$HOST_UUID" || { echo "FAILED: PIF scan - see $L"; exit 1; }
+echo "SUCCESS. Rebooting now."
+reboot

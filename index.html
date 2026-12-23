@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#07111f" />
+    <title>HyperBridge</title>
+    <link rel="icon" type="image/png" href="/hyperbridge-icon-master.png" />
+    <style>
+      html,body,#app{width:100%;height:100%;margin:0;background:#07111f;color:#eaf2ff}
+      .boot-shell{height:100%;display:grid;place-items:center;background:radial-gradient(circle at 70% 10%,#17395c 0,transparent 40%),linear-gradient(145deg,#06101d,#0a1728 58%,#071321);font-family:Segoe UI,sans-serif}
+      .boot-card{display:flex;align-items:center;gap:16px;padding:18px 22px;border:1px solid rgba(159,193,230,.16);border-radius:18px;background:rgba(7,19,33,.86);box-shadow:0 24px 70px rgba(0,0,0,.3)}
+      .boot-card img{width:42px;height:42px}.boot-card b,.boot-card span{display:block}.boot-card b{font-size:17px}.boot-card span{margin-top:4px;color:#8fa7c0;font-size:10px;letter-spacing:.08em;text-transform:uppercase}.boot-dot{width:8px;height:8px;border-radius:50%;background:#63f5c2;box-shadow:0 0 16px #63f5c2;animation:bootPulse 1s ease-in-out infinite alternate}@keyframes bootPulse{to{opacity:.35}}
+    </style>
+  </head>
+  <body>
+    <div id="app"><div class="boot-shell"><div class="boot-card"><img src="/hyperbridge-icon-master.png" alt="" /><div><b>HyperBridge</b><span>Starting interface</span></div><i class="boot-dot"></i></div></div></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

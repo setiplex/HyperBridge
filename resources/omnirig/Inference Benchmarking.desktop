@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Inference Benchmarking
+Comment=Measure Ollama prompt and generation token speeds
+Icon=utilities-system-monitor
+Terminal=true
+Exec=sh -lc "python3 $HOME/.local/share/hyperbridge/inference-benchmarking.py"
+Categories=Development;System;
+StartupNotify=true

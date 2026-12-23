@@ -1,0 +1,3 @@
+.usb-live-listener-controls { display:grid;grid-template-columns:1fr;gap:9px; }
+.usb-live-listener-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;width:100%}
+.usb-live-listener-actions .btn{box-sizing:border-box;width:100%;min-width:0;height:40px;padding:0 10px;justify-content:center;white-space:nowrap}

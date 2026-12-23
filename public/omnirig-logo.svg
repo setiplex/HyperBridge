@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="tile" x1="128" y1="64" x2="896" y2="960" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#29203F"/><stop offset="1" stop-color="#11101C"/>
+    </linearGradient>
+    <linearGradient id="violet" x1="264" y1="272" x2="624" y2="736" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C4ACFF"/><stop offset="1" stop-color="#8961EF"/>
+    </linearGradient>
+    <linearGradient id="mint" x1="560" y1="304" x2="792" y2="736" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8DF4DD"/><stop offset="1" stop-color="#3BC6B1"/>
+    </linearGradient>
+  </defs>
+  <rect x="24" y="24" width="976" height="976" rx="224" fill="url(#tile)"/>
+  <rect x="36" y="36" width="952" height="952" rx="212" stroke="#B49ADB" stroke-opacity=".18" stroke-width="8"/>
+  <path d="M448 288 224 512 448 736" stroke="url(#violet)" stroke-width="96" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m600 288 200 200-200 200" stroke="url(#mint)" stroke-width="96" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M600 768H800" stroke="#AA87FA" stroke-width="64" stroke-linecap="round"/>
+</svg>
